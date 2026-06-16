@@ -1,0 +1,6 @@
+{
+  "name": "CodeBot: Jogo de Labirinto",
+  "description": "Um jogo de programação interativo focado em controlar robôs usando JavaScript e Python em labirintos virtuais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
